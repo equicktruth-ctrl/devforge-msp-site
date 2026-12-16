@@ -160,8 +160,14 @@ html.dark-mode .logo-pair .logo-dark {
 }
 
 .brand-band {
-  height: 168px;
-  background: #07111f url("../assets/devforge-hero.jpg") center center / cover no-repeat;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1536 / 592;
+  background-color: #07111f;
+  background-image: url("../assets/devforge-hero.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
 }
 
 main.container {
@@ -860,10 +866,6 @@ html.dark-mode .contact-panel h3 {
   .site-nav a {
     font-size: 0.95rem;
     padding: 0.4rem 0.5rem;
-  }
-
-  .brand-band {
-    height: 112px;
   }
 
   main.container {
