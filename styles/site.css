@@ -161,12 +161,11 @@ html.dark-mode .logo-pair .logo-dark {
 
 .brand-band {
   width: 100%;
-  height: auto;
-  aspect-ratio: 1536 / 592;
-  background-color: #07111f;
+  height: clamp(120px, 18vw, 240px);
+  background-color: #05080f;
   background-image: url("../assets/devforge-hero.jpg");
   background-repeat: no-repeat;
-  background-position: center;
+  background-position: center center;
   background-size: contain;
 }
 
