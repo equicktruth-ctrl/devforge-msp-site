@@ -159,14 +159,31 @@ html.dark-mode .logo-pair .logo-dark {
   background: rgba(255, 255, 255, 0.28);
 }
 
-.brand-band {
+.brand-banner {
+  display: block;
   width: 100%;
-  height: clamp(120px, 18vw, 240px);
-  background-color: #05080f;
-  background-image: url("../assets/devforge-hero.jpg");
-  background-repeat: no-repeat;
-  background-position: center center;
-  background-size: contain;
+  margin: 0;
+  background: #062044;
+}
+
+.brand-banner img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  aspect-ratio: 2048 / 768;
+}
+
+.banner-tagline {
+  display: none;
+  margin: 0;
+  padding: 0.75rem 1rem 0.9rem;
+  background: #062044;
+  color: #f4f8ff;
+  text-align: center;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.45;
 }
 
 main.container {
@@ -897,5 +914,13 @@ html.dark-mode .contact-panel h3 {
 
   .work-card .btn-custom {
     align-self: stretch;
+  }
+
+  .brand-banner img {
+    aspect-ratio: 1248 / 768;
+  }
+
+  .banner-tagline {
+    display: block;
   }
 }
