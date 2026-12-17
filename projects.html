@@ -52,7 +52,13 @@
       <span class="icon" aria-hidden="true">☀️</span>
     </button>
   </header>
-  <div class="brand-band" aria-hidden="true"></div>
+  <picture class="brand-banner">
+    <source media="(max-width: 640px)" srcset="assets/devforge-banner-mobile.webp" type="image/webp" />
+    <source media="(max-width: 640px)" srcset="assets/devforge-banner-mobile.jpg" type="image/jpeg" />
+    <source srcset="assets/devforge-banner.webp" type="image/webp" />
+    <img src="assets/devforge-banner.jpg" width="2048" height="768" alt="DevForge IT: web development, AI-assisted solutions and IT automation" />
+  </picture>
+  <p class="banner-tagline">Web Development • AI-Assisted Solutions • IT Automation</p>
 
   <main class="container">
     <header class="page-header">
