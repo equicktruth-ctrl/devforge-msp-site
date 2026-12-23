@@ -476,6 +476,16 @@ html.dark-mode .service-card .service-meta {
   border-top: 4px solid #6610f2;
 }
 
+.work-card-featured + .work-card-featured {
+  margin-top: 1rem;
+}
+
+.work-card-featured img {
+  aspect-ratio: auto;
+  object-fit: cover;
+  object-position: center;
+}
+
 .work-card-featured .work-card-body p {
   flex: 0 1 auto;
 }
