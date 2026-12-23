@@ -509,22 +509,6 @@ html.dark-mode .work-card .demo-note {
   color: #d1d5db;
 }
 
-@media (min-width: 800px) {
-  .work-card-featured {
-    display: grid;
-    grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.9fr);
-    align-items: stretch;
-  }
-
-  .work-card-featured img {
-    height: auto;
-    aspect-ratio: 16 / 10;
-    object-fit: cover;
-    object-position: top center;
-    align-self: start;
-  }
-}
-
 .steps {
   list-style: none;
   padding: 0;
