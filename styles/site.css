@@ -517,9 +517,11 @@ html.dark-mode .work-card .demo-note {
   }
 
   .work-card-featured img {
-    height: 100%;
-    min-height: 280px;
-    aspect-ratio: auto;
+    height: auto;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    object-position: top center;
+    align-self: start;
   }
 }
 
