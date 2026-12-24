@@ -331,6 +331,7 @@ html.dark-mode .btn-custom-secondary {
 
 .include-grid,
 .work-grid,
+.demo-grid,
 .steps,
 .post-list {
   display: grid;
@@ -476,18 +477,18 @@ html.dark-mode .service-card .service-meta {
   border-top: 4px solid #6610f2;
 }
 
-.work-card-featured + .work-card-featured {
-  margin-top: 1rem;
-}
-
 .work-card-featured img {
-  aspect-ratio: auto;
+  aspect-ratio: 16 / 10;
   object-fit: cover;
-  object-position: center;
+  object-position: top center;
 }
 
 .work-card-featured .work-card-body p {
   flex: 0 1 auto;
+}
+
+.demo-grid .work-card-featured h3 {
+  font-size: 1.05rem;
 }
 
 .demo-badge {
@@ -876,7 +877,8 @@ html.dark-mode .contact-panel h3 {
 @media (min-width: 700px) {
   .include-grid,
   .post-list,
-  .work-grid {
+  .work-grid,
+  .demo-grid {
     grid-template-columns: 1fr 1fr;
   }
 }
@@ -902,6 +904,7 @@ html.dark-mode .contact-panel h3 {
 @media (min-width: 1000px) {
   .include-grid,
   .work-grid,
+  .demo-grid,
   .projects-grid {
     grid-template-columns: repeat(3, 1fr);
   }
