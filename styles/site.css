@@ -332,6 +332,7 @@ html.dark-mode .btn-custom-secondary {
 .include-grid,
 .work-grid,
 .demo-grid,
+.tech-grid,
 .steps,
 .post-list {
   display: grid;
@@ -518,6 +519,91 @@ html.dark-mode .demo-badge {
 }
 
 html.dark-mode .work-card .demo-note {
+  color: #d1d5db;
+}
+
+.demo-tier-title {
+  margin: 1.5rem 0 0.4rem;
+  font-size: 1.15rem;
+  line-height: 1.35;
+  color: #1e3a8a;
+}
+
+html.dark-mode .demo-tier-title {
+  color: #bfdbfe;
+}
+
+.tech-grid {
+  margin: 0.85rem 0 0.25rem;
+  align-items: stretch;
+}
+
+.tech-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.tech-stack .work-card {
+  flex: 1 1 auto;
+}
+
+.tech-grid .work-card-featured h3 {
+  font-size: 1.12rem;
+}
+
+.demo-qa {
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 0.9rem 1rem 0.85rem;
+}
+
+html.dark-mode .demo-qa {
+  background: rgba(17, 24, 39, 0.96);
+  border-color: #374151;
+  color: #e5e7eb;
+}
+
+.demo-qa h4 {
+  margin: 0 0 0.55rem;
+  font-size: 0.95rem;
+  line-height: 1.35;
+  color: #1e3a8a;
+}
+
+html.dark-mode .demo-qa h4 {
+  color: #bfdbfe;
+}
+
+.demo-qa details {
+  border-top: 1px solid #e5e7eb;
+  padding: 0.55rem 0 0.15rem;
+}
+
+html.dark-mode .demo-qa details {
+  border-top-color: #374151;
+}
+
+.demo-qa summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: #1f2937;
+  line-height: 1.4;
+}
+
+html.dark-mode .demo-qa summary {
+  color: #e5e7eb;
+}
+
+.demo-qa details p {
+  margin: 0.45rem 0 0.35rem;
+  color: #4b5563;
+  font-size: 0.95rem;
+}
+
+html.dark-mode .demo-qa details p {
   color: #d1d5db;
 }
 
@@ -907,6 +993,34 @@ html.dark-mode .contact-panel h3 {
   .demo-grid,
   .projects-grid {
     grid-template-columns: repeat(3, 1fr);
+  }
+
+  .tech-grid {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-areas:
+      "netpulse-card sentinel-card"
+      "netpulse-qa sentinel-qa";
+    align-items: stretch;
+  }
+
+  .tech-stack {
+    display: contents;
+  }
+
+  .tech-stack:first-child .work-card {
+    grid-area: netpulse-card;
+  }
+
+  .tech-stack:first-child .demo-qa {
+    grid-area: netpulse-qa;
+  }
+
+  .tech-stack:last-child .work-card {
+    grid-area: sentinel-card;
+  }
+
+  .tech-stack:last-child .demo-qa {
+    grid-area: sentinel-qa;
   }
 }
 
