@@ -479,8 +479,9 @@ html.dark-mode .service-card .service-meta {
 
 .work-card-featured img {
   aspect-ratio: 16 / 10;
-  object-fit: cover;
-  object-position: top center;
+  object-fit: contain;
+  object-position: center;
+  background: #111827;
 }
 
 .work-card-featured .work-card-body p {
@@ -877,8 +878,7 @@ html.dark-mode .contact-panel h3 {
 @media (min-width: 700px) {
   .include-grid,
   .post-list,
-  .work-grid,
-  .demo-grid {
+  .work-grid {
     grid-template-columns: 1fr 1fr;
   }
 }
