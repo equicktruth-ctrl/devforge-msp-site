@@ -996,10 +996,10 @@ html.dark-mode .contact-panel h3 {
   }
 
   .tech-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     grid-template-areas:
-      "netpulse-card sentinel-card"
-      "netpulse-qa sentinel-qa";
+      "netpulse-card sentinel-card atlas-card"
+      "netpulse-qa sentinel-qa atlas-qa";
     align-items: stretch;
   }
 
@@ -1007,20 +1007,28 @@ html.dark-mode .contact-panel h3 {
     display: contents;
   }
 
-  .tech-stack:first-child .work-card {
+  .tech-stack:nth-child(1) .work-card {
     grid-area: netpulse-card;
   }
 
-  .tech-stack:first-child .demo-qa {
+  .tech-stack:nth-child(1) .demo-qa {
     grid-area: netpulse-qa;
   }
 
-  .tech-stack:last-child .work-card {
+  .tech-stack:nth-child(2) .work-card {
     grid-area: sentinel-card;
   }
 
-  .tech-stack:last-child .demo-qa {
+  .tech-stack:nth-child(2) .demo-qa {
     grid-area: sentinel-qa;
+  }
+
+  .tech-stack:nth-child(3) .work-card {
+    grid-area: atlas-card;
+  }
+
+  .tech-stack:nth-child(3) .demo-qa {
+    grid-area: atlas-qa;
   }
 }
 
