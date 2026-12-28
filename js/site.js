@@ -59,6 +59,7 @@
 
     var payload = {};
     new FormData(form).forEach(function (value, key) {
+      if (key === "botcheck" && !value) return;
       payload[key] = value;
     });
 
@@ -69,7 +70,7 @@
     }
     setStatus("pending", "Sending...");
 
-    fetch("https://formsubmit.co/ajax/info@devforgeit.com", {
+    fetch("https://api.web3forms.com/submit", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
@@ -88,9 +89,7 @@
           });
       })
       .then(function (result) {
-        var successFlag = result.body && result.body.success;
-        var failedFlag = successFlag === false || successFlag === "false";
-        if (!result.ok || result.status !== 200 || failedFlag) {
+        if (!(result.ok && result.body && result.body.success === true)) {
           throw new Error("submit failed");
         }
         form.reset();
