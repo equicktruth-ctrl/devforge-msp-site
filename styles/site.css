@@ -312,6 +312,11 @@ html.dark-mode main a:not(.btn-custom):hover {
   text-decoration: none;
 }
 
+.btn-custom:disabled {
+  opacity: 0.72;
+  cursor: wait;
+}
+
 .btn-custom-secondary {
   background: transparent;
   color: #5b21b6;
@@ -697,6 +702,59 @@ html.dark-mode .sort-dropdown {
 
 html.dark-mode .form-note {
   color: #d1d5db;
+}
+
+.contact-panel .form-status {
+  margin: 0.85rem 0 0;
+  padding: 0.75rem 0.9rem;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.form-status[hidden] {
+  display: none;
+}
+
+.form-status-pending {
+  background: #eef2ff;
+  color: #3730a3;
+  border: 1px solid #c7d2fe;
+}
+
+.form-status-success {
+  background: #ecfdf5;
+  color: #065f46;
+  border: 1px solid #a7f3d0;
+}
+
+.form-status-error {
+  background: #fef2f2;
+  color: #991b1b;
+  border: 1px solid #fecaca;
+}
+
+.form-status a {
+  color: inherit;
+  font-weight: 700;
+}
+
+html.dark-mode .form-status-pending {
+  background: #1e1b4b;
+  color: #c7d2fe;
+  border-color: #4338ca;
+}
+
+html.dark-mode .form-status-success {
+  background: #064e3b;
+  color: #a7f3d0;
+  border-color: #047857;
+}
+
+html.dark-mode .form-status-error {
+  background: #450a0a;
+  color: #fecaca;
+  border-color: #b91c1c;
 }
 
 .contact-layout {

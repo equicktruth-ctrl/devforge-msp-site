@@ -26,3 +26,82 @@
     });
   });
 })();
+
+(function () {
+  var form = document.querySelector(".quote-form");
+  if (!form) return;
+
+  var statusEl = document.getElementById("form-status");
+  var submitBtn = form.querySelector('[type="submit"]');
+  var defaultLabel = submitBtn ? submitBtn.textContent : "Send quote request";
+  var sending = false;
+  var successMessage =
+    "Thanks! Your quote request has been sent. Erik or Dammie will get back to you within one business day.";
+  var errorMessage =
+    'We could not send your quote request. Please email <a href="mailto:info@devforgeit.com">info@devforgeit.com</a> or call <a href="tel:+14079066779">407-906-6779</a>.';
+
+  function setStatus(kind, html) {
+    if (!statusEl) return;
+    statusEl.hidden = false;
+    statusEl.className = "form-status form-status-" + kind;
+    statusEl.innerHTML = html;
+  }
+
+  function restoreButton() {
+    if (!submitBtn) return;
+    submitBtn.disabled = false;
+    submitBtn.textContent = defaultLabel;
+  }
+
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+    if (sending) return;
+
+    var payload = {};
+    new FormData(form).forEach(function (value, key) {
+      payload[key] = value;
+    });
+
+    sending = true;
+    if (submitBtn) {
+      submitBtn.disabled = true;
+      submitBtn.textContent = "Sending...";
+    }
+    setStatus("pending", "Sending...");
+
+    fetch("https://formsubmit.co/ajax/info@devforgeit.com", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        Accept: "application/json",
+      },
+      body: JSON.stringify(payload),
+    })
+      .then(function (response) {
+        return response
+          .json()
+          .catch(function () {
+            return null;
+          })
+          .then(function (body) {
+            return { ok: response.ok, status: response.status, body: body };
+          });
+      })
+      .then(function (result) {
+        var successFlag = result.body && result.body.success;
+        var failedFlag = successFlag === false || successFlag === "false";
+        if (!result.ok || result.status !== 200 || failedFlag) {
+          throw new Error("submit failed");
+        }
+        form.reset();
+        sending = false;
+        restoreButton();
+        setStatus("success", successMessage);
+      })
+      .catch(function () {
+        sending = false;
+        restoreButton();
+        setStatus("error", errorMessage);
+      });
+  });
+})();
