@@ -980,6 +980,25 @@ html.dark-mode .view-all-btn {
   font-size: 1.05rem;
 }
 
+.footer-landings {
+  margin: 1.15rem auto 0.4rem;
+  max-width: 46rem;
+}
+
+.footer-landings-title {
+  margin: 0.85rem auto 0.3rem;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.footer-landings p {
+  margin: 0.25rem auto;
+}
+
+.landing-faq .include-card h3 {
+  font-size: 1.05rem;
+}
+
 .site-footer a {
   color: #5b21b6;
   font-weight: 600;
