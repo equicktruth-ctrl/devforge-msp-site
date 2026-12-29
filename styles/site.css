@@ -1178,6 +1178,10 @@ html.dark-mode .contact-panel h3 {
 }
 
 @media (max-width: 1040px) {
+  html {
+    scroll-padding-top: 9.75rem;
+  }
+
   .site-header {
     height: auto;
     flex-wrap: wrap;
