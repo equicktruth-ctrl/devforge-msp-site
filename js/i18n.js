@@ -43,9 +43,30 @@
     return node.getAttribute(attr);
   }
 
+  var SOCIAL_ASSET = /social-management-(portrait|landscape)(?:-(?:es|ht|pt))?(\.(?:jpe?g|webp))/gi;
+
+  function localizeSocialUrl(value, lang) {
+    if (!value || value.indexOf("social-management-") === -1) return value;
+    return value.replace(SOCIAL_ASSET, function (_, kind, ext) {
+      return "social-management-" + kind + (lang === "en" ? "" : "-" + lang) + ext;
+    });
+  }
+
+  function applySocialGraphics(scope, lang) {
+    var root = scope === document ? document : scope;
+    root.querySelectorAll("img[src*='social-management-'], source[srcset*='social-management-'], meta[content*='social-management-']").forEach(function (el) {
+      ["src", "srcset", "content"].forEach(function (prop) {
+        if (!el.hasAttribute(prop)) return;
+        var original = remember(el, prop, el.getAttribute(prop));
+        el.setAttribute(prop, localizeSocialUrl(original, lang));
+      });
+    });
+  }
+
   function apply(root) {
     var scope = root || document;
     var lang = current;
+    applySocialGraphics(scope, lang);
     var walker = document.createTreeWalker(scope === document ? document.body : scope, NodeFilter.SHOW_TEXT, {
       acceptNode: function (node) {
         var parent = node.parentElement;
@@ -89,11 +110,11 @@
     if (!LANGS[lang]) lang = "en";
     current = lang;
     document.documentElement.lang = LANGS[lang].html;
-    document.documentElement.classList.remove("i18n-pending");
     if (persist !== false) {
       try { localStorage.setItem(STORE, lang); } catch (err) {}
     }
     apply(document);
+    document.documentElement.classList.remove("i18n-pending");
     syncSwitchers();
     var toggle = document.querySelector(".nav-toggle");
     if (toggle) {
