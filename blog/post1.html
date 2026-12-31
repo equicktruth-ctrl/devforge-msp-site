@@ -36,6 +36,15 @@
   <meta name="twitter:image" content="https://devforgeit.com/preview.png" />
   <link rel="icon" href="../assets/logo_lightmode_onheader.png" type="image/png" />
   <link rel="stylesheet" href="../styles/site.css" />
+  <script>
+    try {
+      var savedLang = localStorage.getItem("lang");
+      if (savedLang && savedLang !== "en") document.documentElement.classList.add("i18n-pending");
+      if (savedLang === "es" || savedLang === "ht") document.documentElement.lang = savedLang;
+      if (savedLang === "pt") document.documentElement.lang = "pt-BR";
+    } catch (e) {}
+    setTimeout(function () { document.documentElement.classList.remove("i18n-pending"); }, 2000);
+  </script>
 </head>
 <body>
   <header class="site-header">
@@ -123,5 +132,7 @@
     </p>
   </footer>
   <script src="../js/site.js"></script>
+  <script src="../js/i18n-dict.js"></script>
+  <script src="../js/i18n.js"></script>
 </body>
 </html>

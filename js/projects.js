@@ -43,9 +43,18 @@ function displayRepos(repos) {
   if (!grid) return;
 
   if (count) {
-    count.textContent = repos.length === 1
-      ? "Showing 1 public repository"
-      : "Showing " + repos.length + " public repositories";
+    var lang = window.DevForgeI18n ? window.DevForgeI18n.lang() : "en";
+    if (repos.length === 1) {
+      count.textContent = window.DevForgeI18n ? window.DevForgeI18n.t("Showing 1 public repository") : "Showing 1 public repository";
+    } else if (lang === "es") {
+      count.textContent = "Mostrando " + repos.length + " repositorios públicos";
+    } else if (lang === "ht") {
+      count.textContent = "N ap montre " + repos.length + " depo piblik";
+    } else if (lang === "pt") {
+      count.textContent = "Mostrando " + repos.length + " repositórios públicos";
+    } else {
+      count.textContent = "Showing " + repos.length + " public repositories";
+    }
   }
 
   if (!repos.length) {
@@ -95,6 +104,7 @@ function sortProjects() {
   }
 
   displayRepos(sorted);
+  if (window.DevForgeI18n) window.DevForgeI18n.apply(document.getElementById("github-repos"));
 }
 
 function fetchGitHubRepos() {
@@ -107,6 +117,7 @@ function fetchGitHubRepos() {
     .then(function (repos) {
       allRepos = (Array.isArray(repos) ? repos : []).filter(isListedRepo);
       sortProjects();
+      if (window.DevForgeI18n) window.DevForgeI18n.apply(document.getElementById("github-repos"));
     })
     .catch(function () {
       if (!grid) return;
@@ -124,5 +135,8 @@ if (typeof module !== "undefined" && module.exports) {
 } else {
   var sortDropdown = document.getElementById("sortDropdown");
   if (sortDropdown) sortDropdown.addEventListener("change", sortProjects);
+  document.addEventListener("devforge:langchange", function () {
+    if (allRepos.length) sortProjects();
+  });
   fetchGitHubRepos();
 }

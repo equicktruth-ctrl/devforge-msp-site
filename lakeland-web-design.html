@@ -48,6 +48,15 @@
   <meta name="twitter:image" content="https://devforgeit.com/preview.png" />
   <link rel="icon" href="assets/logo_lightmode_onheader.png" type="image/png" />
   <link rel="stylesheet" href="styles/site.css" />
+  <script>
+    try {
+      var savedLang = localStorage.getItem("lang");
+      if (savedLang && savedLang !== "en") document.documentElement.classList.add("i18n-pending");
+      if (savedLang === "es" || savedLang === "ht") document.documentElement.lang = savedLang;
+      if (savedLang === "pt") document.documentElement.lang = "pt-BR";
+    } catch (e) {}
+    setTimeout(function () { document.documentElement.classList.remove("i18n-pending"); }, 2000);
+  </script>
 </head>
 <body>
   <header class="site-header">
@@ -82,7 +91,7 @@
   <main class="container">
     <header class="page-header">
       <h1>Lakeland web design for a Polk County business that needs a real site</h1>
-      <p class="lede">Lakeland sits between Tampa and Orlando, and a lot of local businesses still run on a Facebook page or a phone number passed along by a neighbor. DevForge IT builds a mobile-friendly website that says what you do in Lakeland and Polk County, and how to reach you. A simple one-page site starts at $250. Call <a href="tel:+14079066779">407-906-6779</a>.</p>
+      <p class="lede">Lakeland sits between Tampa and Orlando, and a lot of local businesses still run on a Facebook page or a phone number passed along by a neighbor. DevForge IT builds a mobile-friendly website that says what you do in Lakeland and Polk County, and how to reach you. A simple one-page site starting at $250. Call <a href="tel:+14079066779">407-906-6779</a>.</p>
       <div class="page-header-actions">
         <a class="btn-custom" href="https://devforgeit.com/#contact">Request a website quote</a>
         <a class="btn-custom btn-custom-secondary" href="tel:+14079066779">Call 407-906-6779</a>
@@ -149,7 +158,7 @@
 
     <section id="pricing">
       <h2 class="section-title">What a website costs</h2>
-      <p>Websites start at $250 for a simple one-page site. Larger multi-page sites are quoted. We confirm the pages and how Lakeland customers should reach you before work starts.</p>
+      <p>Websites starting at $250 for a simple one-page site. Larger multi-page sites are quoted. We confirm the pages and how Lakeland customers should reach you before work starts.</p>
     </section>
 
     <section id="faq" class="landing-faq">
@@ -157,7 +166,7 @@
       <div class="service-stack">
         <article class="include-card">
           <h3>What does a website cost?</h3>
-          <p>A simple one-page site starts at $250. A multi-page site, a version in English, Spanish, or another language, or booking is quoted. Domain name not included, billed at cost; most are about $10-$20 a year, premium names cost more.</p>
+          <p>A simple one-page site starting at $250. A multi-page site, a version in English, Spanish, or another language, or booking is quoted. Domain names range from $10.00 to $5000.00, aren't included, and are billed at cost.</p>
         </article>
         <article class="include-card">
           <h3>Do you work in Lakeland if most of your other pages mention Orlando?</h3>
@@ -237,5 +246,7 @@
     </p>
   </footer>
   <script src="js/site.js"></script>
+  <script src="js/i18n-dict.js"></script>
+  <script src="js/i18n.js"></script>
 </body>
 </html>

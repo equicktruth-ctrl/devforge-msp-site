@@ -33,6 +33,115 @@ html.dark-mode body {
   background-image: url("../assets/bg-dark-circuits.jpg");
 }
 
+html.i18n-pending body {
+  visibility: hidden;
+}
+
+.nav-toggle {
+  display: none;
+  width: 42px;
+  height: 42px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 11px 10px;
+  cursor: pointer;
+}
+
+.nav-toggle span {
+  display: block;
+  width: 100%;
+  height: 2px;
+  flex: 0 0 2px;
+  margin: 3px 0;
+  background: #fff;
+  border-radius: 2px;
+}
+
+.lang-switch {
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.lang-switch-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 40px;
+  padding: 0.35rem 0.7rem;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  font: inherit;
+  font-size: 0.86rem;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.lang-switch-btn:hover,
+.lang-switch.is-open .lang-switch-btn {
+  background: rgba(255, 255, 255, 0.16);
+  color: #ffe0b2;
+}
+
+.lang-switch-code {
+  letter-spacing: 0.04em;
+}
+
+@media (max-width: 1280px) and (min-width: 1041px) {
+  .lang-switch-name {
+    display: none;
+  }
+}
+
+.lang-switch-menu {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 0.4rem);
+  z-index: 50;
+  min-width: 12.5rem;
+  margin: 0;
+  padding: 0.35rem;
+  list-style: none;
+  background: #0d1b2e;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.28);
+}
+
+.lang-switch-menu button {
+  display: block;
+  width: 100%;
+  padding: 0.55rem 0.7rem;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: #fff;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.lang-switch-menu button:hover,
+.lang-switch-menu button.is-active {
+  background: rgba(255, 224, 178, 0.14);
+  color: #ffe0b2;
+}
+
+#lang-switch-menu {
+  display: none;
+}
+
+main,
+.site-nav,
+.site-footer,
+.btn-custom,
+.pricing-card,
+.include-card {
+  overflow-wrap: break-word;
+}
+
 /* Header: same height and alignment on every page. */
 .site-header {
   position: sticky;
@@ -1225,15 +1334,52 @@ html.dark-mode .contact-panel h3 {
     padding: 0.45rem 0.75rem 0.55rem;
   }
 
-  .site-nav {
-    order: 3;
-    flex: 1 0 100%;
-    margin-left: 0;
+  .nav-toggle {
+    display: inline-flex;
+    flex-direction: column;
     justify-content: center;
+    align-items: stretch;
+    order: 2;
+    margin-left: auto;
   }
 
   .mode-toggle {
-    order: 2;
+    order: 3;
+  }
+
+  #lang-switch-header {
+    display: none;
+  }
+
+  .site-nav {
+    display: none;
+    order: 4;
+    flex: 1 0 100%;
+    margin-left: 0;
+    justify-content: flex-start;
+    padding: 0.35rem 0 0.2rem;
+  }
+
+  .site-header.nav-open .site-nav {
+    display: flex;
+  }
+
+  #lang-switch-menu {
+    display: block;
+    width: 100%;
+    margin-top: 0.35rem;
+  }
+
+  #lang-switch-menu .lang-switch-btn {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  #lang-switch-menu .lang-switch-menu {
+    position: static;
+    width: 100%;
+    margin-top: 0.35rem;
+    box-shadow: none;
   }
 
   .site-nav a {
