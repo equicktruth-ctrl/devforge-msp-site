@@ -770,7 +770,11 @@ window.DEVFORGE_I18N = {
     "Can you build this for cleaning, landscaping, or a mobile mechanic?": "¿Pueden construir esto para limpieza, jardinería o un mecánico móvil?",
     "Yes. The live demo uses HVAC, plumbing, and electrical as sample trades. Your site would list the jobs you actually take. We do not copy the fictional SunState prices or phone number onto a client site.": "Sí. La demo en vivo usa HVAC, plomería y electricidad como oficios de muestra. Su sitio listaría los trabajos que usted realmente acepta. No copiamos los precios ni el teléfono ficticios de SunState en el sitio de un cliente.",
     "Ask for a contractor website quote": "Pida una cotización de sitio web para contratistas",
-    "and ask for Erik or Dammie, or send the quote form. Tell us the trade, the area you cover, and whether you want a simple page or a quote-and-booking flow. You can also email": "y pida hablar con Erik o Dammie, o envíe el formulario de cotización. Díganos el oficio, la zona que cubre y si quiere una página simple o un flujo de cotización y reserva. También puede escribir a"
+    "and ask for Erik or Dammie, or send the quote form. Tell us the trade, the area you cover, and whether you want a simple page or a quote-and-booking flow. You can also email": "y pida hablar con Erik o Dammie, o envíe el formulario de cotización. Díganos el oficio, la zona que cubre y si quiere una página simple o un flujo de cotización y reserva. También puede escribir a",
+    "A Google review": "Una reseña de Google",
+    "Google review": "Reseña de Google",
+    "5 out of 5 stars": "5 de 5 estrellas",
+    "Read it on Google": "Leerla en Google"
   },
   "ht": {
     "Websites for Therapists, Massage and Wellness Practices | DevForge IT": "Sit wèb pou terapis, masaj, ak pratik byennèt | DevForge IT",
@@ -1543,7 +1547,11 @@ window.DEVFORGE_I18N = {
     "Can you build this for cleaning, landscaping, or a mobile mechanic?": "Èske nou ka bati sa pou netwayaj, jaden, oswa yon mekanisyen mobil?",
     "Yes. The live demo uses HVAC, plumbing, and electrical as sample trades. Your site would list the jobs you actually take. We do not copy the fictional SunState prices or phone number onto a client site.": "Wi. Demo an dirèk la itilize HVAC, plonbri, ak elektrik kòm metye echantiyon. Sit ou ta mete travay ou vrèman pran. Nou pa kopye pri oswa nimewo telefòn fiktif SunState sou sit yon kliyan.",
     "Ask for a contractor website quote": "Mande yon pri sit wèb pou kontraktè",
-    "and ask for Erik or Dammie, or send the quote form. Tell us the trade, the area you cover, and whether you want a simple page or a quote-and-booking flow. You can also email": "epi mande Erik oswa Dammie, oswa voye fòm pri a. Di nou metye a, zòn ou kouvri, ak si ou vle yon paj senp oswa yon sistèm pri ak rezèvasyon. Ou ka ekri tou"
+    "and ask for Erik or Dammie, or send the quote form. Tell us the trade, the area you cover, and whether you want a simple page or a quote-and-booking flow. You can also email": "epi mande Erik oswa Dammie, oswa voye fòm pri a. Di nou metye a, zòn ou kouvri, ak si ou vle yon paj senp oswa yon sistèm pri ak rezèvasyon. Ou ka ekri tou",
+    "A Google review": "Yon revi Google",
+    "Google review": "Revi Google",
+    "5 out of 5 stars": "5 sou 5 zetwal",
+    "Read it on Google": "Li li sou Google"
   },
   "pt": {
     "Websites for Therapists, Massage and Wellness Practices | DevForge IT": "Sites para terapeutas, massagem e consultórios de bem-estar | DevForge IT",
@@ -2316,6 +2324,10 @@ window.DEVFORGE_I18N = {
     "Can you build this for cleaning, landscaping, or a mobile mechanic?": "Vocês conseguem fazer isso para limpeza, jardinagem ou um mecânico móvel?",
     "Yes. The live demo uses HVAC, plumbing, and electrical as sample trades. Your site would list the jobs you actually take. We do not copy the fictional SunState prices or phone number onto a client site.": "Sim. A demonstração ao vivo usa HVAC, encanamento e elétrica como ofícios de amostra. O seu site listaria os trabalhos que você realmente aceita. Não copiamos os preços nem o telefone fictícios da SunState para o site de um cliente.",
     "Ask for a contractor website quote": "Peça um orçamento de site para empreiteiros",
-    "and ask for Erik or Dammie, or send the quote form. Tell us the trade, the area you cover, and whether you want a simple page or a quote-and-booking flow. You can also email": "e peça para falar com Erik ou Dammie, ou envie o formulário de orçamento. Conte o ofício, a área que você cobre e se quer uma página simples ou um fluxo de orçamento e agendamento. Você também pode escrever para"
+    "and ask for Erik or Dammie, or send the quote form. Tell us the trade, the area you cover, and whether you want a simple page or a quote-and-booking flow. You can also email": "e peça para falar com Erik ou Dammie, ou envie o formulário de orçamento. Conte o ofício, a área que você cobre e se quer uma página simples ou um fluxo de orçamento e agendamento. Você também pode escrever para",
+    "A Google review": "Uma avaliação no Google",
+    "Google review": "Avaliação no Google",
+    "5 out of 5 stars": "5 de 5 estrelas",
+    "Read it on Google": "Ler no Google"
   }
 };

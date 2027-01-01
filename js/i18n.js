@@ -73,7 +73,7 @@
         if (!parent) return NodeFilter.FILTER_REJECT;
         var tag = parent.tagName;
         if (tag === "SCRIPT" || tag === "STYLE" || tag === "NOSCRIPT") return NodeFilter.FILTER_REJECT;
-        if (parent.closest("[data-lang-switch]")) return NodeFilter.FILTER_REJECT;
+        if (parent.closest("[data-lang-switch], [data-i18n-skip]")) return NodeFilter.FILTER_REJECT;
         if (!normalize(node.nodeValue)) return NodeFilter.FILTER_REJECT;
         return NodeFilter.FILTER_ACCEPT;
       }
