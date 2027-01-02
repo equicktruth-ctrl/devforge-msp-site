@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>DevForge IT | Websites for Small Businesses</title>
-  <meta name="description" content="DevForge IT builds mobile-friendly websites for small businesses and individuals who do not have one yet, with an optional English and Spanish version. Call 407-906-6779. Central Florida, from Tampa Bay to Orlando, the Treasure Coast, and remote." />
+  <meta name="description" content="DevForge IT builds mobile-friendly websites for small businesses and individuals who do not have one yet, with an optional version in English, Spanish, or another language. Call 407-906-6779. Central Florida, from Tampa Bay to Orlando, the Treasure Coast, and remote." />
   <link rel="canonical" href="https://devforgeit.com/" />
   <script>
     try {
@@ -35,7 +35,7 @@
   }
   </script>
   <meta property="og:title" content="DevForge IT — Websites for Small Businesses" />
-  <meta property="og:description" content="Mobile-friendly websites for small businesses and individuals, with an optional English and Spanish version. Call Erik or Dammie at 407-906-6779." />
+  <meta property="og:description" content="Mobile-friendly websites for small businesses and individuals, with an optional version in English, Spanish, or another language. Call Erik or Dammie at 407-906-6779." />
   <meta property="og:url" content="https://devforgeit.com/" />
   <meta property="og:image" content="https://devforgeit.com/preview.png" />
   <meta property="og:image:width" content="1200" />
@@ -44,10 +44,19 @@
   <meta property="og:site_name" content="DevForge IT" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="DevForge IT — Websites for Small Businesses" />
-  <meta name="twitter:description" content="Mobile-friendly websites for small businesses and individuals, with an optional English and Spanish version. Call Erik or Dammie at 407-906-6779." />
+  <meta name="twitter:description" content="Mobile-friendly websites for small businesses and individuals, with an optional version in English, Spanish, or another language. Call Erik or Dammie at 407-906-6779." />
   <meta name="twitter:image" content="https://devforgeit.com/preview.png" />
   <link rel="icon" href="assets/logo_lightmode_onheader.png" type="image/png" />
   <link rel="stylesheet" href="styles/site.css" />
+  <script>
+    try {
+      var savedLang = localStorage.getItem("lang");
+      if (savedLang && savedLang !== "en") document.documentElement.classList.add("i18n-pending");
+      if (savedLang === "es" || savedLang === "ht") document.documentElement.lang = savedLang;
+      if (savedLang === "pt") document.documentElement.lang = "pt-BR";
+    } catch (e) {}
+    setTimeout(function () { document.documentElement.classList.remove("i18n-pending"); }, 2000);
+  </script>
 </head>
 <body>
   <header class="site-header">
@@ -61,7 +70,7 @@
     <nav class="site-nav" aria-label="Primary">
       <a href="index.html" aria-current="page">Home</a>
       <a href="services.html">Services</a>
-      <a href="#social-media">Social Media</a>
+      <a href="social-media.html">Social Media</a>
       <a href="experience.html">Experience</a>
       <span class="nav-break" aria-hidden="true"></span>
       <a href="projects.html">Client Stories</a>
@@ -82,7 +91,7 @@
   <main class="container">
     <header class="page-header">
       <h1>A website for the business that does not have one yet</h1>
-      <p class="lede">DevForge IT builds clear, mobile-friendly websites for small businesses and for individuals who are still sending people to a social page, a text thread, or nowhere at all. You get pages that say what you do, a way for people to reach you, and the option of an English and Spanish version. Erik and Dammie also help with the computers and security behind the business when you need that.</p>
+      <p class="lede">DevForge IT builds clear, mobile-friendly websites for small businesses and for individuals who are still sending people to a social page, a text thread, or nowhere at all. You get pages that say what you do, a way for people to reach you, and the option of a version in English, Spanish, or another language. Erik and Dammie also help with the computers and security behind the business when you need that.</p>
       <div class="page-header-actions">
         <a class="btn-custom" href="contact.html">Request a website quote</a>
         <a class="btn-custom btn-custom-secondary" href="projects.html">See recent websites</a>
@@ -117,8 +126,8 @@
           <p>Each important page gets a clear title and a short description, which is what a search result shows under your link. The wording says what you do and where you work.</p>
         </article>
         <article class="include-card">
-          <h3>Optional English/Spanish toggle</h3>
-          <p>When your customers read in both languages, we can add a switch so you are not keeping two unrelated websites. You still share one address.</p>
+          <h3>Optional language switch</h3>
+          <p>When your customers read in more than one language, we can add a switch so you are not keeping unrelated websites. You still share one address. Available in English, Spanish, Portuguese, Haitian Creole, or any other language you prefer. Just ask.</p>
         </article>
         <article class="include-card">
           <h3>Upkeep</h3>
@@ -287,115 +296,40 @@
       </div>
     </section>
 
-    <section id="other-services">
-      <h2 class="section-title">Other ways we can help</h2>
-      <p>The website is usually the first project. When the rest of the technology needs attention, you still talk to the same two people. DevForge IT works with clients across Central Florida, from Tampa Bay to Orlando, down the Treasure Coast, and with remote clients.</p>
-      <div class="include-grid">
-        <article class="include-card">
-          <h3>Managed IT support</h3>
-          <p>Erik helps with laptops, Wi-Fi, printers, updates, and the ordinary problems that stop a workday. You get a person who already knows your setup, not a new help desk every time you call.</p>
-        </article>
-        <article class="include-card">
-          <h3>Cybersecurity</h3>
-          <p>Dammie focuses on cybersecurity engineering, threat protection, and secure system design. For a small team that usually means practical steps: multi-factor authentication, a password manager, backups, and a short written list of what was tightened.</p>
-        </article>
-        <article class="include-card">
-          <h3>Cloud setup and automation</h3>
-          <p>We organize tools you already use, including Microsoft 365, shared files, and the accounts that go with them. Where the same details get retyped all day, a form, a reminder, or a handoff can take that repetitive step.</p>
-        </article>
-      </div>
-      <p class="follow-copy">DevForge IT is a two-person team. Erik focuses on IT operations, support, web development, and the workflows people use every day. Dammie focuses on cybersecurity engineering, threat protection, and secure system design. Between the two of us, the website, day-to-day reliability, and longer-term security stay with people you can name.</p>
-      <p>
-        <a href="https://www.linkedin.com/in/erik-j-v" target="_blank" rel="noopener noreferrer">Erik on LinkedIn</a>
-        ·
-        <a href="https://github.com/equicktruth-ctrl" target="_blank" rel="noopener noreferrer">Erik on GitHub</a>
-        ·
-        <a href="https://www.linkedin.com/in/dammie-ajewole-935088280/" target="_blank" rel="noopener noreferrer">Dammie on LinkedIn</a>
-        ·
-        <a href="https://github.com/Secmode" target="_blank" rel="noopener noreferrer">Dammie on GitHub</a>
-      </p>
-      <div class="button-row">
-        <a class="btn-custom" href="services.html">Read the services</a>
-      </div>
+    <section id="google-review">
+      <h2 class="section-title">A Google review</h2>
+      <figure class="review-card">
+        <div class="review-card-top">
+          <span class="review-badge">
+            <svg class="review-google-g" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+              <path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.4h6.5c-.3 1.5-1.1 2.7-2.4 3.6v3h3.9c2.3-2.1 3.5-5.2 3.5-8.7z"/>
+              <path fill="#34A853" d="M12 24c3.2 0 5.9-1.1 7.9-2.9l-3.9-3c-1.1.7-2.4 1.2-4 1.2-3.1 0-5.7-2.1-6.6-4.9H1.4v3.1C3.4 21.3 7.4 24 12 24z"/>
+              <path fill="#FBBC05" d="M5.4 14.4c-.2-.7-.4-1.5-.4-2.4s.1-1.6.4-2.4V6.5H1.4C.5 8.2 0 10 0 12s.5 3.8 1.4 5.5l4-3.1z"/>
+              <path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4C17.9 1.2 15.2 0 12 0 7.4 0 3.4 2.7 1.4 6.5l4 3.1C6.3 6.8 8.9 4.8 12 4.8z"/>
+            </svg>
+            Google review
+          </span>
+          <span class="review-stars" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+        </div>
+        <blockquote class="review-quote" lang="en" data-i18n-skip>
+          <p>Efficient and reliable. Erick did an amazing job getting my business page up and running. He implemented all the ideas I shared with him.</p>
+        </blockquote>
+        <figcaption class="review-attribution">Juliana, Bodywork Therapies</figcaption>
+        <a class="review-link" href="https://goo.gl/maps/e28SsuVd7J6KpX8t5" target="_blank" rel="noopener">Read it on Google</a>
+      </figure>
     </section>
 
-    <section id="social-media">
+    <section id="social-media-teaser">
       <h2 class="section-title">Social Media Management</h2>
-      <h3 class="demo-tier-title">Keep your business posting, even when you're busy</h3>
-      <p>Your customers check your social pages before they call. If the last post is months old, they may wonder if you're still open. DevForge IT plans, designs and posts for you, so your pages stay active while you run your business. Month to month, no setup fee, and you approve every post before it goes live.</p>
-      <div class="pricing-grid">
-        <article class="pricing-card">
-          <h3>Starter</h3>
-          <p class="pricing-price">$199/month</p>
-          <p class="pricing-summary">For businesses that want a steady presence on one platform.</p>
-          <ul>
-            <li>2 posts a week (about 8 a month)</li>
-            <li>1 platform of your choice: Instagram, Facebook, TikTok or LinkedIn</li>
-            <li>Branded graphics, captions and hashtags</li>
-            <li>Scheduled and posted for you</li>
-            <li>You approve every post before it goes live</li>
-          </ul>
-          <a class="btn-custom" href="#contact">Get started</a>
-        </article>
-        <article class="pricing-card pricing-card-featured">
-          <p class="demo-badge">Most popular</p>
-          <h3>Growth</h3>
-          <p class="pricing-price">$349/month</p>
-          <p class="pricing-summary">For businesses that want to show up in more places, including Google.</p>
-          <ul>
-            <li>3 posts a week (about 12 a month)</li>
-            <li>2 platforms of your choice</li>
-            <li>Branded graphics, captions and hashtags</li>
-            <li>Up to 2 short vertical videos a month, made from photos or clips you send</li>
-            <li>1 Google Business Profile post every week</li>
-            <li>A short monthly summary of what was posted and how it did</li>
-            <li>You approve every post before it goes live</li>
-          </ul>
-          <a class="btn-custom" href="#contact">Get started</a>
-        </article>
-        <article class="pricing-card">
-          <h3>Website + Social</h3>
-          <p class="pricing-summary">Launch your new website and your social pages together.</p>
-          <ul>
-            <li>Websites starting at $250, plus Starter social media management at $199/month</li>
-            <li>Domain name not included, billed separately at cost (most are about $10-$20 a year; premium names cost more)</li>
-            <li>Your posts link back to your new site</li>
-          </ul>
-          <a class="btn-custom" href="#contact">Get started</a>
-        </article>
-      </div>
-      <p class="social-terms">No setup fee, month to month, you approve every post.</p>
-      <p class="social-terms">Not included: ad spend, on-location shoots, comment/DM replies.</p>
-      <h3 class="demo-tier-title">Questions</h3>
-      <div class="include-grid">
-        <article class="include-card">
-          <h3>Do I need to send photos?</h3>
-          <p>It helps, but it isn't required. Phone photos of your work, your team or your place work well. If you don't have photos, we design branded graphics for you.</p>
-        </article>
-        <article class="include-card">
-          <h3>Do I get to approve posts?</h3>
-          <p>Yes. You see each month's posts before anything goes live, and you can ask for changes.</p>
-        </article>
-        <article class="include-card">
-          <h3>Is there a contract?</h3>
-          <p>No. Plans are month to month with no setup fee, and you can cancel anytime before your next month.</p>
-        </article>
-        <article class="include-card">
-          <h3>Which platforms do you post to?</h3>
-          <p>Instagram, Facebook, TikTok and LinkedIn, plus Google Business Profile on the Growth plan. We'll recommend the best fit for your customers.</p>
-        </article>
-      </div>
-      <h3 class="demo-tier-title">Ready to stop worrying about posting?</h3>
-      <p>Tell us about your business and we'll recommend the right plan.</p>
+      <p>Month-to-month posting for Instagram, Facebook, TikTok, LinkedIn, and Google. You approve every post before it goes live.</p>
       <div class="button-row">
-        <a class="btn-custom" href="#contact">Request a free quote</a>
-        <a class="btn-custom btn-custom-secondary" href="tel:+14079066779">Call or text 407-906-6779</a>
+        <a class="btn-custom" href="social-media.html">See social media plans</a>
       </div>
     </section>
 
     <section id="contact">
       <h2 class="section-title">Talk with Erik or Dammie</h2>
-      <p>Call <a href="tel:+14079066779">407-906-6779</a> and ask for Erik or Dammie, or email <a href="mailto:info@devforgeit.com">info@devforgeit.com</a>. Say whether you need a first website, a refresh, or an English and Spanish version. Existing clients who need support or maintenance can email <a href="mailto:support@devforgeit.com">support@devforgeit.com</a>. The contact page has the quote form, the area we cover, and what happens after you write.</p>
+      <p>Call <a href="tel:+14079066779">407-906-6779</a> and ask for Erik or Dammie, or email <a href="mailto:info@devforgeit.com">info@devforgeit.com</a>. Say whether you need a first website, a refresh, or a version in English, Spanish, or another language. Existing clients who need support or maintenance can email <a href="mailto:support@devforgeit.com">support@devforgeit.com</a>. The contact page has the quote form, the area we cover, and what happens after you write.</p>
       <div class="button-row">
         <a class="btn-custom" href="contact.html">Go to the contact page</a>
       </div>
@@ -437,7 +371,7 @@
     <nav class="footer-landings" aria-label="Who we build for and areas we serve">
       <p class="footer-landings-title">Who we build for</p>
       <p>
-        <a href="bilingual-websites.html">Bilingual English and Spanish websites</a>
+        <a href="bilingual-websites.html">Websites in English, Spanish, or another language</a>
         <span aria-hidden="true"> · </span>
         <a href="websites-for-therapists.html">Websites for therapists and wellness practices</a>
         <span aria-hidden="true"> · </span>
@@ -475,5 +409,12 @@
     </p>
   </footer>
   <script src="js/site.js"></script>
+  <script src="js/i18n-dict.js"></script>
+  <script src="js/i18n.js"></script>
+  <script>
+    if (location.hash === "#social-media") {
+      location.replace("social-media.html");
+    }
+  </script>
 </body>
 </html>

@@ -33,8 +33,12 @@
 
   var statusEl = document.getElementById("form-status");
   var submitBtn = form.querySelector('[type="submit"]');
-  var defaultLabel = submitBtn ? submitBtn.textContent : "Send quote request";
+  var defaultLabel = "Send quote request";
   var sending = false;
+  function t(source) {
+    return window.DevForgeI18n ? window.DevForgeI18n.t(source) : source;
+  }
+
   var successMessage =
     "Thanks! Your quote request has been sent. Erik or Dammie will get back to you within one business day.";
   var errorMessage =
@@ -50,7 +54,7 @@
   function restoreButton() {
     if (!submitBtn) return;
     submitBtn.disabled = false;
-    submitBtn.textContent = defaultLabel;
+    submitBtn.textContent = t(defaultLabel);
   }
 
   form.addEventListener("submit", function (event) {
@@ -66,9 +70,9 @@
     sending = true;
     if (submitBtn) {
       submitBtn.disabled = true;
-      submitBtn.textContent = "Sending...";
+      submitBtn.textContent = t("Sending...");
     }
-    setStatus("pending", "Sending...");
+    setStatus("pending", t("Sending..."));
 
     fetch("https://api.web3forms.com/submit", {
       method: "POST",
@@ -95,12 +99,12 @@
         form.reset();
         sending = false;
         restoreButton();
-        setStatus("success", successMessage);
+        setStatus("success", t(successMessage));
       })
       .catch(function () {
         sending = false;
         restoreButton();
-        setStatus("error", errorMessage);
+        setStatus("error", t("We could not send your quote request. Please email") + ' <a href="mailto:info@devforgeit.com">info@devforgeit.com</a> ' + t("or call") + ' <a href="tel:+14079066779">407-906-6779</a>.');
       });
   });
 })();
